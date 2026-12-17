@@ -110,6 +110,8 @@ p:last-child { margin-bottom: 0; }
 .btn-primary { background: var(--accent); color: #fff6ef; }
 .btn-primary:hover { background: var(--accent-2); color: #fff6ef; }
 .btn-ghost { border-color: var(--line-strong); color: var(--ink); background: transparent; }
+.hero .btn-ghost, .shop-hero .btn-ghost { border-color: rgba(255, 248, 241, .5); color: #fff8f1; }
+.hero .btn-ghost:hover, .shop-hero .btn-ghost:hover { border-color: #fff8f1; color: #fff8f1; background: rgba(255,248,241,.08); }
 .btn-ghost:hover { border-color: var(--ink); background: transparent; color: var(--ink); }
 .btn-light { background: var(--paper); color: var(--ink); }
 .btn-light:hover { background: #fff; color: var(--ink); }
