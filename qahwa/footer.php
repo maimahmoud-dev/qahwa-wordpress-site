@@ -18,8 +18,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 				<h3><?php esc_html_e( 'Find us', 'qahwa' ); ?></h3>
 				<p>
 					<?php esc_html_e( '18 El Geish Street, Mansoura, Egypt', 'qahwa' ); ?><br>
-					<a href="tel:+205012345678">+20 50 1234 5678</a><br>
-					<a href="mailto:hello@qahwa.example">hello@qahwa.example</a>
+					<span>+20 50 1234 5678</span><br>
+					<span>hello@qahwa.example</span>
 				</p>
 			</div>
 			<div>
