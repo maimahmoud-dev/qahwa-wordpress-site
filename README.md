@@ -2,7 +2,7 @@
 
 A small WordPress site for a specialty coffee shop in Mansoura: a custom theme written in PHP (no page builder, no theme framework) and a companion plugin that turns the menu into structured content.
 
-**Live demo:** https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/maimahmoud-dev/qahwa-wordpress-site/main/blueprint.json — a real WordPress site running in the browser through WordPress Playground (no hosting account needed).
+**Live preview:** https://maimahmoud-dev.github.io/qahwa-wordpress-site/ - a static HTML build of the pages the theme renders (the same markup and CSS), published with GitHub Pages. It is a preview, not a running WordPress install: the cart-free site below is real WordPress + PHP, and the theme and plugin source in this repo is what runs it.
 
 ![Qahwa home page](screenshot-desktop-home.png)
 
