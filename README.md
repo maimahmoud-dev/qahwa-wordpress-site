@@ -4,7 +4,7 @@ A small WordPress site for a specialty coffee shop in Mansoura: a custom theme w
 
 **Live preview:** https://maimahmoud-dev.github.io/qahwa-wordpress-site/ - a static HTML build of the pages the theme renders (the same markup and CSS), published with GitHub Pages. It is a preview, not a running WordPress install: the cart-free site below is real WordPress + PHP, and the theme and plugin source in this repo is what runs it.
 
-![Qahwa home page](screenshot-desktop-home.png)
+![Qahwa home page](screenshots/desktop-home.png)
 
 ## What is in here
 
@@ -47,11 +47,12 @@ npx @wp-playground/cli@latest server \
 
 ## Screenshots
 
+Captured from the GitHub Pages preview.
+
 | Phone (390 px) | Desktop (1440 px) |
 | --- | --- |
-| ![Phone](screenshot-phone-home.png) | ![Desktop](screenshot-desktop-home.png) |
+| ![Phone](screenshots/phone-home.png) | ![Desktop](screenshots/desktop-home.png) |
 
-More: `screenshot-desktop-menu.png`, `screenshot-desktop-post.png`, `screenshot-phone-menu.png`.
 
 ## Notes
 
